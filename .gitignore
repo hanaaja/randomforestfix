@@ -1,0 +1,4 @@
+*.parquet
+.venv/
+.venv-1/
+DatasetCICIDS2018_clean/
